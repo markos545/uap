@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-09T17:19:41Z",
+  "generated_at": "2026-11-16T16:51:10Z",
   "source": "GitHub REST API + GitLab REST API (pre-computed)",
   "repos": {
     "github.com/absint/compcert": {
@@ -265,8 +265,8 @@
       "default_branch": "main",
       "pushed_at": "2026-06-10T08:24:44Z",
       "archived": false,
-      "fetched_at": "2026-11-09T17:18:23Z",
-      "etag": "\"e6b13fd6a94d44fd0821ccd8bc6b1fedafe4cb4563b3351b47c1d1bf5f910652\""
+      "fetched_at": "2026-11-16T16:51:07Z",
+      "etag": "\"04f3593b05696ab2f263d4febcb768afc4a88bd4feca8e93ba02213e55b8f290\""
     },
     "github.com/edge-group-polito/pca": {
       "repo": "github.com/edge-group-polito/PCA",
@@ -805,19 +805,19 @@
       "provider": "github",
       "host": "github.com",
       "html_url": "https://github.com/openhwfoundation/core-v-verif",
-      "stars": 739,
+      "stars": 742,
       "forks": 333,
       "watchers": 51,
-      "open_issues": 173,
-      "commits": 4664,
+      "open_issues": 174,
+      "commits": 4666,
       "contributors": 95,
       "language": "Assembly",
       "license_spdx_id": "NOASSERTION",
       "default_branch": "master",
-      "pushed_at": "2026-11-04T15:36:15Z",
+      "pushed_at": "2026-11-11T08:27:48Z",
       "archived": false,
-      "fetched_at": "2026-11-09T17:17:44Z",
-      "etag": "\"e48e37c91e8496de0adee8fa180a33db7f957a05591ba5a13e2b00f7457b7203\""
+      "fetched_at": "2026-11-16T16:51:02Z",
+      "etag": "\"4ffb16b05e842684006f4efafa9fdffccf1df08d620b275134e2deacecc5cef1\""
     },
     "github.com/openhwfoundation/cv-hpdcache": {
       "repo": "github.com/openhwfoundation/cv-hpdcache",
@@ -825,45 +825,45 @@
       "host": "github.com",
       "html_url": "https://github.com/openhwfoundation/cv-hpdcache",
       "stars": 124,
-      "forks": 62,
+      "forks": 63,
       "watchers": 14,
-      "open_issues": 7,
-      "commits": 404,
+      "open_issues": 9,
+      "commits": 405,
       "contributors": 21,
       "language": "SystemVerilog",
       "license_spdx_id": "NOASSERTION",
       "default_branch": "master",
-      "pushed_at": "2026-11-05T14:28:11Z",
+      "pushed_at": "2026-11-16T09:57:18Z",
       "archived": false,
-      "fetched_at": "2026-11-09T17:18:08Z",
-      "etag": "\"d912f325dbaddbef56b12b27f676f9551e44fe9545e147f1c3f6e55b9dee3cf0\""
+      "fetched_at": "2026-11-16T16:51:04Z",
+      "etag": "\"2b4a3d2a83f4fafe5ae8c7e35c30983570be47f7282c0cf2f91700ffa4002c69\""
     },
     "github.com/openhwfoundation/cva6": {
       "repo": "github.com/openhwfoundation/cva6",
       "provider": "github",
       "host": "github.com",
       "html_url": "https://github.com/openhwfoundation/cva6",
-      "stars": 3188,
-      "forks": 1052,
+      "stars": 3196,
+      "forks": 1060,
       "watchers": 92,
-      "open_issues": 350,
+      "open_issues": 357,
       "commits": 7577,
       "contributors": 249,
       "language": "Assembly",
       "license_spdx_id": "NOASSERTION",
       "default_branch": "master",
-      "pushed_at": "2026-11-09T15:11:06Z",
+      "pushed_at": "2026-11-16T07:36:11Z",
       "archived": false,
-      "fetched_at": "2026-11-09T17:17:40Z",
-      "etag": "\"80fb8923eed9fe55fc99c11fd6244210b99e5ab6b69cc944d30d711a359a1af8\""
+      "fetched_at": "2026-11-16T16:51:00Z",
+      "etag": "\"fa50dcb0a75f0866c0677e22dc4e5baf4bf22c5e3661e239d6d9bab1c3c5869c\""
     },
     "github.com/openhwfoundation/cve2": {
       "repo": "github.com/openhwfoundation/cve2",
       "provider": "github",
       "host": "github.com",
       "html_url": "https://github.com/openhwfoundation/cve2",
-      "stars": 72,
-      "forks": 48,
+      "stars": 73,
+      "forks": 49,
       "watchers": 7,
       "open_issues": 173,
       "commits": 2363,
@@ -873,27 +873,27 @@
       "default_branch": "main",
       "pushed_at": "2026-10-09T17:02:04Z",
       "archived": false,
-      "fetched_at": "2026-11-09T17:17:33Z",
-      "etag": "\"4a1c78bf6998587b5c05db16aa3a8271f4f9cdf29337d2850d2bc118c74e1078\""
+      "fetched_at": "2026-11-16T16:50:57Z",
+      "etag": "\"b0b325c4d81fe97a398787eeefbc9f0baa26c047e0407f67b962928da9668edc\""
     },
     "github.com/openhwfoundation/cvfpu": {
       "repo": "github.com/openhwfoundation/cvfpu",
       "provider": "github",
       "host": "github.com",
       "html_url": "https://github.com/openhwfoundation/cvfpu",
-      "stars": 651,
+      "stars": 653,
       "forks": 178,
       "watchers": 37,
-      "open_issues": 56,
-      "commits": 319,
+      "open_issues": 55,
+      "commits": 325,
       "contributors": 34,
       "language": "SystemVerilog",
       "license_spdx_id": "Apache-2.0",
       "default_branch": "develop",
-      "pushed_at": "2026-11-09T12:39:53Z",
+      "pushed_at": "2026-11-12T01:50:54Z",
       "archived": false,
-      "fetched_at": "2026-11-09T17:17:00Z",
-      "etag": "\"d4991a21b57713ca11459332ccb5a25a25d0d2ea14fdecd7c3c4307df0eac7da\""
+      "fetched_at": "2026-11-16T16:50:54Z",
+      "etag": "\"a45065f17f3ff4c92ceb5cd87007237980e139a694b9c6d6f063e8130867de5f\""
     },
     "github.com/openhwfoundation/meta-cva6-yocto": {
       "repo": "github.com/openhwfoundation/meta-cva6-yocto",
@@ -911,8 +911,8 @@
       "default_branch": "main",
       "pushed_at": "2026-01-26T11:47:10Z",
       "archived": false,
-      "fetched_at": "2026-11-09T17:18:51Z",
-      "etag": "\"16906747c481ba00e1ad7a7f7c69ce2c9ee83858a537f4f5916a19ab8d30c810\""
+      "fetched_at": "2026-11-16T16:51:09Z",
+      "etag": "\"5130dbc382e466b70c5a041c07a64527cd724be33ab63508e53d3681b831515b\""
     },
     "github.com/pulp-platform/ara": {
       "repo": "github.com/pulp-platform/ara",
